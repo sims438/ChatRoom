@@ -29,3 +29,4 @@ C:\Users\simra\source\repos\ChatRoom\ChatRoom\obj\Debug\net8.0\refint\ChatRoom.d
 C:\Users\simra\source\repos\ChatRoom\ChatRoom\obj\Debug\net8.0\ChatRoom.pdb
 C:\Users\simra\source\repos\ChatRoom\ChatRoom\obj\Debug\net8.0\ChatRoom.genruntimeconfig.cache
 C:\Users\simra\source\repos\ChatRoom\ChatRoom\obj\Debug\net8.0\ref\ChatRoom.dll
+C:\Users\simra\source\repos\ChatRoom\ChatRoom\obj\Debug\net8.0\ChatRoom.sourcelink.json
